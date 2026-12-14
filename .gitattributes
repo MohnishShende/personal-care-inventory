@@ -1,0 +1,7 @@
+*.png binary
+*.csv -text
+*.txt -text
+*.md text eol=lf
+*.py text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
